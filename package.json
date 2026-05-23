@@ -1,0 +1,9 @@
+{
+  "name": "masurai-line-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Masurai - LINE bot (Pollinations)",
+  "engines": {
+    "node": ">=18"
+  }
+}
